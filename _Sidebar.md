@@ -1,5 +1,6 @@
-* [Cursed ideas](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Ideas)
-* Accepted mods
-  * [Negative quality](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Negative-quality)
-* Completed mods
-  * [Silly asteroid grabbers](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Silly-asteroid-grabbers)
+* [Home](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki)
+  * [Cursed ideas](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Ideas)
+  * Accepted mods
+    * [Negative quality](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Negative-quality)
+  * Completed mods
+    * [Silly asteroid grabbers](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Silly-asteroid-grabbers)
