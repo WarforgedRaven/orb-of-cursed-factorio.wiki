@@ -18,4 +18,5 @@ Welcome to the orb-of-cursed-factorio wiki!
 * Biters with floaties can cross water
 
 ## Accepted Ideas
-* negative-quality
+* [Negative quality](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Negative-quality)
+* [Silly asteroid grabbers](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Silly-asteroid-grabbers)
