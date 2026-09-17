@@ -17,7 +17,5 @@ Welcome to the orb-of-cursed-factorio wiki!
 * Demon core (drains life but infinite fuel?)
 * Biters with floaties can cross water
 
-#### See mod-description for more information on mods
-
 ## Accepted Ideas
 * negative-quality
