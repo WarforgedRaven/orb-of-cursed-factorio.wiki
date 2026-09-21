@@ -1,4 +1,4 @@
-## Ideas
+### Suggestions from Orb and the community
 * Happiness bar
 * Science
     * Different names
