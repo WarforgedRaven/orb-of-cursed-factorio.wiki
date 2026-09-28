@@ -1,5 +1,4 @@
 ## Welcome to the orb-of-cursed-factorio wiki!
----
 ### Suggestions from Orb and the community
 * Happiness bar
 * Science
@@ -16,3 +15,6 @@
 * Destroying trees can spawn Captain planet & Lorax
 * Demon core (drains life but infinite fuel?)
 * Biters with floaties can cross water
+
+#### Want to help?
+If you want to work on a specific mod, just send me a message so I can link your repository in the nav bar
