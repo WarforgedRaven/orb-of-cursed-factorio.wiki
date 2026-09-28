@@ -9,5 +9,4 @@ Proposed names
 
 Chance to make a negative quality to be determined. (Maybe the same chance (or double) of making a quality one)
 
-### Working on mod
-* Warforged_raven
+[Repository](https://github.com/WarforgedRaven/negative-quality)
