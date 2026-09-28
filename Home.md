@@ -8,7 +8,7 @@
     * Happy science (needs to do happy stuff to craft the science)
 * Research 
     * Finished jumpscare soundbyte
-    * Twitch chat integration
+    * Twitch chat integration ([Can't be done via mod](https://github.com/maritaria/twitch-factorio-bridge))
 * Negative quality (up to -100%)
 * Bullshit AI feature (soundbytes)
 * Cutting down trees => spider jumpscare
