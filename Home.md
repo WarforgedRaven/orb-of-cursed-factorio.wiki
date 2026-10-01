@@ -1,20 +1,40 @@
 ## Welcome to the orb-of-cursed-factorio wiki!
 ### Suggestions from Orb and the community
+
+General ideas
 * Happiness bar
-* Science
-    * Different names
-    * Playlist (each science has a different sound effect)
-    * Consumable science (linked to happiness bar?)
-    * Happy science (needs to do happy stuff to craft the science)
-* Research 
-    * Finished jumpscare soundbyte
-    * Twitch chat integration ([Can't be done via mod](https://github.com/maritaria/twitch-factorio-bridge))
+* Science:
+  * Different names
+  * Playlist (each science has a different sound effect)
+  * Consumable science (linked to happiness bar?)
+  * Happy science (needs to do happy stuff to craft the science)
+* Research:
+  * Finished jumpscare soundbyte
+  * Twitch chat integration ([Can't be done via mod](https://github.com/maritaria/twitch-factorio-bridge))
 * Negative quality (up to -100%)
 * Bullshit AI feature (soundbytes)
-* Cutting down trees => spider jumpscare
-* Destroying trees can spawn Captain planet & Lorax
 * Demon core (drains life but infinite fuel?)
-* Biters with floaties can cross water
+* Belts have a chance to flip direction
+
+Location specific
+* Nauvis:
+  * Destroying trees can spawn Captain planet & Lorax
+  * Cutting down trees => spider  jumpscare
+  * Biters with floaties can cross water
+  * Uranium in your inventory drains HP (different values for the 3 types)
+* Vulcanus:
+  * Respawn tiny demolishers?
+* Fulgora:
+  * Oil seal gives multiple liquids (heavy, light, water, lubricant)?
+  * Recyclers need lubricant to run?
+* Gleba:
+  * Exploding trees grow and spread around/in your factory
+  * Circular spoilage lite?
+* Aquilo:
+  * Pipes and buildings frozen with liquid get damaged?
+* Space platform:
+  * .
+
 
 #### Want to help?
-If you want to work on a specific mod, just send me a message so I can link your repository in the nav bar
+If you want to work on a specific mod, just send me a message so I can link your repository in the nav bar, and once it's done, to the info.json
