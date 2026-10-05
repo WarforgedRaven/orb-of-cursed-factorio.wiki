@@ -15,6 +15,7 @@ General ideas
 * Bullshit AI feature (soundbytes)
 * Demon core (drains life but infinite fuel?)
 * Belts have a chance to flip direction
+* Fire alarm chirp instead of entity destroyed
 
 Location specific
 * Nauvis:
@@ -24,6 +25,9 @@ Location specific
   * Uranium in your inventory drains HP (different values for the 3 types)
 * Vulcanus:
   * Respawn tiny demolishers?
+  * Need to periodically craft and drink baha blast to survive
+  * Remove the worms' territory visuals on the map
+  * Rename tungsten to "PURPLE? tungsten"
 * Fulgora:
   * Oil seal gives multiple liquids (heavy, light, water, lubricant)?
   * Recyclers need lubricant to run?
@@ -33,7 +37,7 @@ Location specific
 * Aquilo:
   * Pipes and buildings frozen with liquid get damaged?
 * Space platform:
-  * .
+  * Make the 3 normal asteroid look like premethieum (and promethieum like the 3 others?)
 
 
 #### Want to help?
