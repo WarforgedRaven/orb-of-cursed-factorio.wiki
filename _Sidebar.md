@@ -3,3 +3,4 @@
 * Completed mods
   * [Research jumpscare](https://github.com/WarforgedRaven/research-jumpscare)
   * [Silly asteroid grabbers](https://github.com/WarforgedRaven/silly-asteroid-grabbers)
+* [Mod subdivision](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Mod-subdivision)
