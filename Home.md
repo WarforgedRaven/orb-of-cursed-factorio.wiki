@@ -37,7 +37,7 @@ Location specific
 * Aquilo:
   * Pipes and buildings frozen with liquid get damaged?
 * Space platform:
-  * Make the 3 normal asteroid look like premethieum (and promethieum like the 3 others?)
+  * Make the 3 normal asteroid look like promethieum (and promethieum like the 3 others?)
 
 
 #### Want to help?
