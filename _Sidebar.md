@@ -1,3 +1,4 @@
+* [Home page](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki)
 * Mods under construction
   * [Negative quality](https://github.com/WarforgedRaven/negative-quality)
 * Completed mods
