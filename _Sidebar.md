@@ -4,4 +4,6 @@
 * Completed mods
   * [Research jumpscare](https://github.com/WarforgedRaven/research-jumpscare)
   * [Silly asteroid grabbers](https://github.com/WarforgedRaven/silly-asteroid-grabbers)
+* [Integrated mods](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Integrated-mods)
+  * Purple? tungsten
 * [Mod subdivision](https://github.com/WarforgedRaven/orb-of-cursed-factorio/wiki/Mod-subdivision)
